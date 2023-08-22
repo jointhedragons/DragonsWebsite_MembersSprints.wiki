@@ -8,4 +8,5 @@
 * [Tailwind CSS Docs](https://tailwindcss.com/docs/) helped me to write with tailwind CSS.
 * [Unsplash](https://unsplash.com/s/photos/people) helped me to get images for peoples.
 * [IcoMoon](https://icomoon.io/) helped me to get font icons, it useful because it gives me just icons what I want not like other websites that give me all of Icons till I didn't use it.
+* [Dragons](https://dragons.divzoon.com/) helped me to get colors and font that I will use it in website.
 # Developed by [***@DarkCode662432***](https://github.com/DarkCode662432/) 😊.
