@@ -76,9 +76,8 @@
 - Make any necessary design changes.
 - Test the website and fix any bugs.
 
-##MVP (Days 15-16):
+## MVP (Days 15-16):
 
-- 
 - Launch the MVP of the website.
 - Collect feedback from users and make improvements.
 
